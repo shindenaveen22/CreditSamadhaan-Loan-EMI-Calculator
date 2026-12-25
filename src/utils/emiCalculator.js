@@ -1,7 +1,7 @@
 
-export const calculateEMI = (principal, annualRate, tenureYears) => {
+export const calculateEMI = (principal, annualRate, tenureMonths) => {
     const monthlyRate = annualRate / 12 / 100;
-    const numberOfMonths = tenureYears * 12;
+    const numberOfMonths = tenureMonths;
 
     if (monthlyRate === 0) {
         return principal / numberOfMonths;

@@ -7,9 +7,9 @@ import { calculateEMI } from "./utils/emiCalculator";
 function App() {
   const [result, setResult] = useState(null);
 
-  const handleCalculate = ({ amount, interest, tenure }) => {
-    const emi = calculateEMI(amount, interest, tenure);
-    const totalPayment = emi * tenure * 12;
+  const handleCalculate = ({ amount, interest, tenureMonths }) => {
+    const emi = calculateEMI(amount, interest, tenureMonths);
+    const totalPayment = emi * tenureMonths;
     const totalInterest = totalPayment - amount;
 
     setResult({
